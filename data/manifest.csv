@@ -1,0 +1,10 @@
+pair_id,reference,query,source_verified,publication_permission,semantic_label,split
+1,private/pre_1.jpg,private/post_1.jpg,pending,undocumented,,development
+2,private/pre_2.jpg,private/post_2.jpg,pending,undocumented,,development
+3,private/pre_3.jpg,private/post_3.jpg,pending,undocumented,,development
+4,private/pre_4.jpg,private/post_4.jpg,pending,undocumented,,development
+5,private/pre_5.jpg,private/post_5.jpg,pending,undocumented,,development
+6,private/pre_6.jpg,private/post_6.jpg,pending,undocumented,,development
+7,private/pre_7.jpg,private/post_7.jpg,pending,undocumented,,development
+8,private/pre_8.jpg,private/post_8.jpg,pending,undocumented,,development
+9,private/pre_9.jpg,private/post_9.jpg,pending,undocumented,,development

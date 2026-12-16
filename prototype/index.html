@@ -1,0 +1,52 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Telusur • Pemeriksa gambar</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f1;color:#162e30;font:16px/1.55 "Segoe UI",sans-serif}main,header,footer{width:min(1050px,92%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}header{padding:26px 0;border-bottom:1px solid #d6dedb}.brand{font-weight:750;letter-spacing:-1px;font-size:25px;display:flex;align-items:center;gap:9px}svg{color:#137967}small,footer,.note{color:#586c6a;font-size:14px}.status{font-size:13px;font-weight:600;color:#975214}.ready{color:#126b59}h1{font:normal clamp(36px,5.2vw,61px)/1.08 Georgia,serif;letter-spacing:-.04em;max-width:780px;margin:46px 0 14px}p{margin:6px 0 15px}h2,h3{margin:0 0 12px;line-height:1.25;letter-spacing:-.025em}h2{font-size:24px}h3{font-size:17px}.lead{color:#506160;max-width:740px;font-size:18px;margin-bottom:32px}.paper{padding:28px;background:white;border:1px solid #dce1dc;border-radius:18px}.grid{display:grid;grid-template-columns:1.13fr 1fr;gap:32px}.drop{display:flex;align-items:center;justify-content:center;position:relative;flex-direction:column;text-align:center;border:1.6px dashed #78a59b;border-radius:13px;min-height:340px;background:#f3f9f6;cursor:pointer;padding:15px}.drop:hover,.active{background:#e3f3ec}.drop strong{font-size:19px;margin:14px 0 5px}.drop input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.drop:focus-within{outline:3px solid teal}button,select,input[type=password]{font:inherit;padding:12px 14px;width:100%;border-radius:9px;border:1px solid #b6c8c1;background:white;color:inherit}button{background:#096658;color:white;font-weight:650;cursor:pointer;border:0}button:disabled{opacity:.55;cursor:default}select{margin:7px 0 9px}button:hover:enabled{background:#084e46}#thumb{max-width:100%;max-height:300px;object-fit:contain}.controls{display:flex;flex-direction:column;gap:10px;justify-content:center;min-width:0}.note{margin:0 0 6px}.check{font-size:14px;display:flex;align-items:start;gap:8px}input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:#096658}#msg{margin:16px 0;font-weight:600;color:#845413}#results{margin:20px 0}#results h2{margin:18px 0}.pair,.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}figure{margin:0}.pair img,.cards img{display:block;width:100%;height:340px;background:#f3f4f1;object-fit:contain;border-radius:10px;margin:8px 0}.cards img{height:160px}a{color:#07685b;overflow-wrap:anywhere}figcaption{font-size:14px}.report{border-left:4px solid #158273;padding:16px 20px;background:#f1f8f4;margin:24px 0;overflow-wrap:anywhere}.report p{white-space:pre-wrap}footer{padding:25px 0 35px;border-top:1px solid #dae0dd;font-size:13px;margin-top:36px}#save{margin:20px 0 0;width:auto}progress{width:100%;accent-color:#137967}[hidden]{display:none!important}@media(max-width:710px){.grid,.pair,.cards{grid-template-columns:1fr}.paper{padding:17px}.drop{min-height:220px}.grid{gap:20px}.pair img{height:265px}h1{margin-top:30px}footer,header{flex-wrap:wrap}}
+</style>
+<header><span class="brand"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3"><circle cx="13" cy="13" r="10"/><circle cx="13" cy="13" r="4"/><path d="M20 20L30 30"/></svg>Telusur</span><span class="status" id="status">Memeriksa model lokal…</span></header>
+<main><h1>Telusuri sumber dan perubahan makna gambar</h1>
+<p class="lead">Pilih satu gambar hasil suntingan. Telusur mencari kandidat di internet, memeriksa kemiripan visual, lalu membandingkan pesan kedua gambar.</p>
+<form class="paper grid" id="form">
+<label class="drop" id="drop"><input id="file" type="file" accept="image/jpeg,image/png,image/webp" required aria-label="Pilih gambar"><img id="thumb" hidden alt="Pratinjau unggahan"><span id="hint"><svg width="50" height="50" viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="2"><rect x="5" y="6" width="38" height="36" rx="6"/><path d="M6 33l12-12 10 10 5-5 10 10"/><circle cx="32" cy="16" r="4"/></svg></span><strong id="choose">Pilih atau seret satu gambar</strong><small>JPG, PNG, atau WebP hingga 10 MB</small></label>
+<div class="controls"><h2>Pencarian internet</h2><div><label for="mode">Layanan pencarian</label><select id="mode"><option value="public">Wikimedia Commons + Openverse</option><option value="lens">Google Lens · Chrome tanpa kunci API</option><option value="google">Google Cloud Vision • pencarian balik</option></select><input type="password" id="key" placeholder="Kunci API Google Cloud Vision" autocomplete="off" hidden></div>
+<p class="note" id="privacy"></p><label class="check"><input type="checkbox" required id="consent"><span id="agree"></span></label>
+<button id="run">Cari dan bandingkan →</button></div></form>
+<div id="msg" role="status"></div><progress id="busy" hidden></progress><section class="paper" id="results" hidden></section></main>
+<footer><span>Metodologi Penelitian · POLBAN</span><span>Prototipe lokal · Qwen3.5 4B + OpenCV</span></footer>
+<script>
+const $=id=>document.getElementById(id),box=$('results');
+let active=false,ready=false;
+function add(el,tag,txt,cls){const n=document.createElement(tag);n.textContent=txt||'';if(cls)n.className=cls;el.append(n);return n}
+async function statusCheck(){try{ready=(await (await fetch('/status')).json()).ready}catch{ready=false}
+$('status').textContent=ready?'● Qwen3.5 4B siap':'● Menunggu model lokal';$('status').classList.toggle('ready',ready);$('run').disabled=active||!ready}
+statusCheck();setInterval(statusCheck,8000);
+function mode(){let g=$('mode').value==='google';$('key').hidden=!g;$('key').required=g;$('consent').checked=false;
+$('privacy').textContent=$('mode').value==='lens'?'Chrome akan mengirim gambar tanpa metadata ke Google Lens. Identitas yang terlihat tetap ikut terkirim. Selesaikan verifikasi jika diminta. Kandidat dibandingkan lewat gambar pratinjau.':g?'Google menerima salinan gambar tanpa metadata untuk mencari kecocokan di web. Layanan ini memerlukan kunci API dan dapat menimbulkan biaya.':'Qwen membaca gambar di laptop. Hanya kata kunci hasil analisis yang dikirim ke dua katalog publik. Cakupannya terbatas untuk chat dan unggahan media sosial.';
+$('agree').textContent=$('mode').value!=='public'?'Saya memiliki izin mengirim gambar ini ke Google.':'Saya mengizinkan pengiriman kata kunci ke katalog publik.'}
+if(location.hash==='#lens') $('mode').value='lens';
+if(location.hash==='#vision') $('mode').value='google';
+$('mode').onchange=mode;mode();
+$('file').onchange=()=>{let f=$('file').files[0];if(!f)return;box.replaceChildren();URL.revokeObjectURL($('thumb').src);$('thumb').src=URL.createObjectURL(f);$('thumb').hidden=false;$('hint').hidden=true;$('choose').textContent='Ganti gambar';box.hidden=true;$('msg').textContent='';$('consent').checked=false};
+function pic(parent,src,label,link){let fig=add(parent,'figure');let im=add(fig,'img');im.src=src;im.alt=label;let cap=add(fig,'figcaption');if(link){const a=add(cap,'a',label+' ↗');a.href=link;a.target='_blank';a.rel='noopener noreferrer'}else cap.textContent=label;return fig}
+function render(data){
+ box.replaceChildren();box.hidden=false;const list=data.candidates,ok=data.review?.pasangan==='cocok';
+ add(box,'small',data.search+' · '+data.checked+' dari '+data.found+' kandidat diperiksa');
+ add(box,'h2',ok?'Kandidat rujukan ditemukan':'Bukti sumber belum cukup');
+ if(data.errors.length)add(box,'p','Layanan tidak merespons: '+data.errors.join(', '));
+ if(data.warning)add(box,'p',data.warning);
+ if(list.length){
+ const chosen=list[data.selected??0],pair=add(box,'div','','pair');pic(pair,'data:image/jpeg;base64,'+chosen.image,'Kandidat rujukan · buka halaman',chosen.url);pic(pair,$('thumb').src,'Gambar unggahan');
+ const sec=add(box,'div','','report');
+ if(ok){add(sec,'h2','Makna · '+data.review.label);for(let [k,v] of [['bukti','Bukti kecocokan'],['perubahan','Perubahan yang terlihat'],['makna','Dampak pada pesan']]){add(sec,'h3',v);add(sec,'p',data.review[k])}}
+ else add(sec,'p',data.review?.bukti||'Kecocokan belum cukup untuk menyimpulkan perubahan makna.');
+ add(box,'h3','Hasil pencarian');let cards=add(box,'div','','cards');
+ for(let c of list){let fig=pic(cards,'data:image/jpeg;base64,'+c.image,c.title||'Buka hasil',c.url);add(fig,'p',c.points+' titik cocok · sebaran '+c.spread+'%','note')}
+ add(box,'p','Sebaran menunjukkan luas area yang dicakup titik cocok. Urutan waktu dan asal gambar perlu dikonfirmasi melalui halaman sumber.','note')
+ }else add(box,'p','Coba pencarian balik Google untuk memperluas cakupan.');
+ let btn=add(box,'button','Simpan hasil JSON');btn.id='save';btn.onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,(k,v)=>k==='image'?undefined:v,2)],{type:'application/json'}));a.download='hasil-telusur.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+ box.scrollIntoView({behavior:'smooth'})}
+$('form').onsubmit=async e=>{e.preventDefault();let f=$('file').files[0];if(!f||active||!ready)return;if(f.size>10485760){$('msg').textContent='Ukuran gambar melebihi 10 MB.';return}
+ active=true;for(let n of $('form').elements)n.disabled=true;box.hidden=true;$('busy').hidden=false;$('msg').textContent='Mencari dan memeriksa kandidat. Analisis lokal dapat memerlukan beberapa menit…';
+ try{let resp=await fetch('/analyze',{method:'POST',headers:{'X-Mode':$('mode').value,'X-Vision-Key':$('mode').value==='google'?$('key').value.trim():''},body:f});let data=await resp.json();$('msg').textContent=data.error||'';if(resp.ok)render(data)}
+ catch{$('msg').textContent='Koneksi ke aplikasi lokal terputus. Periksa server dan coba lagi.'}
+ finally{active=false;for(let n of $('form').elements)n.disabled=false;$('busy').hidden=true;statusCheck()}};
+</script></html>

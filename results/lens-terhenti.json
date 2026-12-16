@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-13T00:05:01.385405+07:00",
+  "provider": "Google Lens",
+  "query_source": "post only",
+  "thresholds": [
+    12,
+    8
+  ],
+  "queries": [],
+  "blocked": {
+    "query": "post_1.jpg",
+    "reason": "Hasil Lens belum dapat dibaca. Periksa tampilan atau verifikasi Google di Chrome."
+  }
+}

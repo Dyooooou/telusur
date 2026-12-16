@@ -1,0 +1,758 @@
+{
+  "start": "2026-12-12T23:57:15.655170+07:00",
+  "mode": "Wikimedia Commons + Openverse",
+  "model": "qwen3.5:4b",
+  "min_points": 12,
+  "min_spread": 8,
+  "queries": [
+    {
+      "query": "post_1.jpg",
+      "phrase": "Russian Blue cat sleeping",
+      "search": "Russian Blue cat sleeping",
+      "found": 20,
+      "checked": 17,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "69036c94d27d1f1b795da40a38401cafd942a8efc0970ac8195bc593120bd65a",
+        "1586d43f746a907d94019cc9c86a1b823660555e0010e83e9d629157992123c4",
+        "4f9893991e354edf7e017e83ec5a37c95cff35df450f3d55f9d211c9fcba8dd3"
+      ],
+      "results": [
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "69036c94d27d1f1b795da40a38401cafd942a8efc0970ac8195bc593120bd65a",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "7e82696f9fc7d0c20ac1e3724cbf66473b16d1f7d886c3aba9a881fb97522b7d",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "0aaf73a7858879e22614c2cc4606b173e4b750fed2865f14200b6f6c28544caa",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "1586d43f746a907d94019cc9c86a1b823660555e0010e83e9d629157992123c4",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "108e6c9e9c718a32926f268c5e21eb28459b9d22019aafb34046afdb9dec16db",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "4f9893991e354edf7e017e83ec5a37c95cff35df450f3d55f9d211c9fcba8dd3",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "d96a4fba2413d181644dcf1f4d1134b81ff0fe8d3a77f2c40126290827f0c3f6",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "c4f41615870072cfe9da2eab963f35804dac6fd26b5bed5463e44b1396eb30ef",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "01c83494dbdf4478298835088d43ab329a5434710042473ba73b7fc09401a284",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "1fd824ac0793637f4868e043054ebe8cd4680520ec5967c7dda2cf04f92580c4",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "bd8d4743f736aea15960b904868968eb86c3108a67b7f58f6bf7ba915e1d89e0",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "10d43d6864cd9992acc6b39631fabc6ccb81a8ac32761d79ec615581d7854d2f",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "da8d1b995df4edafb2fb43a5b74869792aabb55425bab969f7e709750a62695e",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "ce562869da83d56d42cb3301d6aa73a83ecf41b0c278993ab5419d28f56277fe",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "856081462bb876d65d51eb6e5246c091dd6731e56c25da96d13ab2a3b495fa3d",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "dec547b44238208443c8eeeb17262ba622c1c3f9ba620aef802ea968143cc72d",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "9335da58ae7db0d37f5c96a83faff7363077f7b1e0da519c20a74178e3421abf",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_2.jpg",
+      "phrase": "man speaking at outdoor event microphone",
+      "search": "man speaking at outdoor event microphone",
+      "found": 2,
+      "checked": 2,
+      "errors": [
+        "Openverse"
+      ],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "48ffe6261a3052bd872deb2818b356cd71872d4770e69efb7a5b1b50c4d1a79c",
+        "e763b46c29b78710006f7fb2bffbf88abcd526d5f6ca9f02e2838482a8c5cc36"
+      ],
+      "results": [
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "e763b46c29b78710006f7fb2bffbf88abcd526d5f6ca9f02e2838482a8c5cc36",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "48ffe6261a3052bd872deb2818b356cd71872d4770e69efb7a5b1b50c4d1a79c",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_3.jpg",
+      "phrase": "BTS World Tour Arirang concert",
+      "search": "BTS World Tour Arirang concert",
+      "found": 10,
+      "checked": 10,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "f12a2de6384d0590af6686edf5bbf275446f6b5901b1ab310df7b0b267a6b25c",
+        "b1507221d566d02b1aef0596e06fc3a913c86955554a65847d3306f9de9edf5f",
+        "19a2b03131bb597f875602e838ed29e9ac300b8c030ae137caaaf5fd3bdf7873"
+      ],
+      "results": [
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "19a2b03131bb597f875602e838ed29e9ac300b8c030ae137caaaf5fd3bdf7873",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "f12a2de6384d0590af6686edf5bbf275446f6b5901b1ab310df7b0b267a6b25c",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "f099dc42a80d55462ff9fd46dbebe48d7ae5ed725fecfaac4dccfbeb96df5c99",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "42e9c5f69e7d936defdcf603518eb40f637394bbb16bf56b9f5dc1149b59eb64",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "d67993e685b740962078d3cc769d9f724c2e9c51ff17d5b0efc6ebc6fd1a7ae8",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "e4f160b363b51a7fe35faf0ae0293cf226c46d262aa68e5de8ba9ed2088d3b16",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "b1507221d566d02b1aef0596e06fc3a913c86955554a65847d3306f9de9edf5f",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "298e13c46a3d780973d5433a2dee7af779e91d22a745819458cce8d6401387f6",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "38437b18fe4a1f55206b31080e300897ac1c66cfd7de81060906014be2fa042c",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "f6745c759f5c6fd4c46606db4d408830f853bad3fd3c63ce91556ef3241e5e9d",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_4.jpg",
+      "phrase": "drilling holes in answer sheet",
+      "search": "drilling holes in answer sheet",
+      "found": 10,
+      "checked": 10,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "e3ce0105fd69073f9430b85b5469835fc5b4ee723cbb871b67ae8c9b13d0c30d",
+        "b52b7da5ba4c5cd4506da78b1795a0690000783c771a3a416631e42709684bef",
+        "cf11dd3de624415c2284adf839197d56fea7b97000e12e24248eac71cdbcbc83"
+      ],
+      "results": [
+        {
+          "points": 4,
+          "spread": 0.0,
+          "sha256": "e3ce0105fd69073f9430b85b5469835fc5b4ee723cbb871b67ae8c9b13d0c30d",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "cf11dd3de624415c2284adf839197d56fea7b97000e12e24248eac71cdbcbc83",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "a089bc7e067433d44bce642a06475e33c213521055b5ce470d47425558c3541d",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "b52b7da5ba4c5cd4506da78b1795a0690000783c771a3a416631e42709684bef",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "bb86ac8af7bc625152031253634c8c6657069cb5fabe631584996f3c8d04f512",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "ae88b7c6e20ec562b0ae03ac1716edb688f8e3a2871cbcee7134d38b135b3c49",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "c9d552a18d3e8324e3a9d638fa8ea405a6894fce38dfc6229249f665dcc984ed",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "e579582c5e8335aa137069f46d3891a54ab7334f4a68ffd83fb8a783c6fd851d",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "e4fa3d4839d46f5ba51a52a33629faf90df331f7731c42bf545003f6e65a7c3f",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "7800b1eac63488a43abd01e61d0c90cc9cd024c2e1c8962ed2e07f807900ae25",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_5.jpg",
+      "phrase": "Man in green shirt sitting outdoors",
+      "search": "Man in green shirt sitting outdoors",
+      "found": 2,
+      "checked": 2,
+      "errors": [
+        "Openverse"
+      ],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "667178f3625d2691aa436c4bfb591b550ba91b9af979a707b7d64d44e0637b84",
+        "eb7e6110a8d1b5b37db8254ac602a5ba652ed7a82cf43a6ce14a1ad854ace0a0"
+      ],
+      "results": [
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "667178f3625d2691aa436c4bfb591b550ba91b9af979a707b7d64d44e0637b84",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "eb7e6110a8d1b5b37db8254ac602a5ba652ed7a82cf43a6ce14a1ad854ace0a0",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_6.jpg",
+      "phrase": "WhatsApp conversation screenshot",
+      "search": "WhatsApp conversation screenshot",
+      "found": 0,
+      "checked": 0,
+      "errors": [
+        "Wikimedia"
+      ],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [],
+      "results": [],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_7.jpg",
+      "phrase": "man sitting in car window with phone showing same image",
+      "search": "man sitting in car window with phone showing same image",
+      "found": 0,
+      "checked": 0,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [],
+      "results": [],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_8.jpg",
+      "phrase": "person with bandaged foot",
+      "search": "person with bandaged foot",
+      "found": 14,
+      "checked": 13,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "0f34f9815038631cf23c95a7e17fb98f53e7a4e3f848c6e2564e13baa70219a0",
+        "80ede1280eed9325059d29b7d2b8e1e09feecb7f288ed162b1249ce3f027ee5b",
+        "20d9cd7011c2a8add64c09dc8a272a1c19a71f519e8a5e7f6a90351f92150817"
+      ],
+      "results": [
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "0f34f9815038631cf23c95a7e17fb98f53e7a4e3f848c6e2564e13baa70219a0",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "80ede1280eed9325059d29b7d2b8e1e09feecb7f288ed162b1249ce3f027ee5b",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "0a7c72e92346318b3524fc3b261237ee1252f49a180cd2bb15345f61e86d174a",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "65d91ca1d3de0cb73fd677cbf8fd20b323042df8777f51cf393cc0d66a54fe21",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "71209c78e64abfde98aba8f6fe5b82cc4a667457ccec5eeb535e727ff71af648",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "20d9cd7011c2a8add64c09dc8a272a1c19a71f519e8a5e7f6a90351f92150817",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "e4cf75127897a09d5bcb847ba1a9c8783a8ec0cbd32d5204941635d3ed61aab2",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "d7d57f285c4aee00a37eac09da4e265fe916c00bb290a6b6e273e0695aa24401",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "d1dd730064e13640da82e8c4dcf3787a8b511b0c286e93c8d542bca27e02906a",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "2dd234f1a00d52982de0cb72dd2f11bbaa8ed23e956923a2213e2870f1d8ad33",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "f37229c6a31f76989aba4d4de218d5c764c8396420f4494cda4b5da866d8ade1",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "83d1ae3c9f5045a062a66c2ee0459d45a9f3375a1056b4c78d11a7294f341a07",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "8dab06135c2c72585292d5d1f912eb6b87f6e480562dac692dfb9ba477a9bbda",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_9.jpg",
+      "phrase": "Indonesian flag waving in village",
+      "search": "Indonesian flag waving in village",
+      "found": 0,
+      "checked": 0,
+      "errors": [
+        "Wikimedia"
+      ],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [],
+      "results": [],
+      "matches_pre": 0,
+      "verified_visual": false
+    }
+  ],
+  "frozen": "2026-12-12T23:57:51.271034+07:00",
+  "end": "2026-12-12T23:57:55.902414+07:00"
+}

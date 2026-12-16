@@ -1,0 +1,247 @@
+{
+  "start": "2026-12-12T23:58:20.556990+07:00",
+  "mode": "Wikimedia Commons + Openverse",
+  "model": "qwen3.5:4b",
+  "min_points": 12,
+  "min_spread": 8,
+  "queries": [
+    {
+      "query": "post_2.jpg",
+      "phrase": "man speaking at outdoor event microphone",
+      "search": "man speaking at outdoor event microphone",
+      "found": 2,
+      "checked": 2,
+      "errors": [
+        "Openverse"
+      ],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "48ffe6261a3052bd872deb2818b356cd71872d4770e69efb7a5b1b50c4d1a79c",
+        "e763b46c29b78710006f7fb2bffbf88abcd526d5f6ca9f02e2838482a8c5cc36"
+      ],
+      "results": [
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "e763b46c29b78710006f7fb2bffbf88abcd526d5f6ca9f02e2838482a8c5cc36",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "48ffe6261a3052bd872deb2818b356cd71872d4770e69efb7a5b1b50c4d1a79c",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_5.jpg",
+      "phrase": "Man in green shirt sitting outdoors",
+      "search": "Man in green shirt sitting outdoors",
+      "found": 2,
+      "checked": 2,
+      "errors": [
+        "Openverse"
+      ],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "667178f3625d2691aa436c4bfb591b550ba91b9af979a707b7d64d44e0637b84",
+        "eb7e6110a8d1b5b37db8254ac602a5ba652ed7a82cf43a6ce14a1ad854ace0a0"
+      ],
+      "results": [
+        {
+          "points": 3,
+          "spread": 0.0,
+          "sha256": "667178f3625d2691aa436c4bfb591b550ba91b9af979a707b7d64d44e0637b84",
+          "vs_pre": {
+            "points": 2,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "eb7e6110a8d1b5b37db8254ac602a5ba652ed7a82cf43a6ce14a1ad854ace0a0",
+          "vs_pre": {
+            "points": 3,
+            "spread": 0.0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_6.jpg",
+      "phrase": "WhatsApp conversation screenshot",
+      "search": "WhatsApp conversation screenshot",
+      "found": 1,
+      "checked": 1,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "73cf85e402bf2f8153987e06dd20161731f4dc2b112d12f726fbfee8839385b6"
+      ],
+      "results": [
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "73cf85e402bf2f8153987e06dd20161731f4dc2b112d12f726fbfee8839385b6",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    },
+    {
+      "query": "post_9.jpg",
+      "phrase": "Indonesian flag waving in village",
+      "search": "Indonesian flag waving in village",
+      "found": 10,
+      "checked": 9,
+      "errors": [],
+      "model": "qwen3.5:4b",
+      "mode": "public",
+      "thresholds": {
+        "points": 12,
+        "spread": 8
+      },
+      "accepted": null,
+      "top3": [
+        "9c22c65004b8b1f474f2aef9c5cd98a20347b8f78f72fbcfcb699c021b99ce0f",
+        "51c0d7b9002ce0d77ca86a0c0536bc22771bb20b5c1b9a5273a14cb038c11467",
+        "cd4628d9108f160a89eef7f0c4595b2cb02440fce333a42e741f41701a320517"
+      ],
+      "results": [
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "cd4628d9108f160a89eef7f0c4595b2cb02440fce333a42e741f41701a320517",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "51c0d7b9002ce0d77ca86a0c0536bc22771bb20b5c1b9a5273a14cb038c11467",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "332627bdf9da15b915532f1db4e82709386d4fc7cd8ac1e55e7ca259713ccac8",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "9c22c65004b8b1f474f2aef9c5cd98a20347b8f78f72fbcfcb699c021b99ce0f",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "96ae70d204b47337d0e15ef8347fcb114f13e1d686bff87ec190fddc439d851a",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "d7cc1a7c2463ca4ede600bce76a0314c2b455de94bc1409a2b8d8dc83238060f",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "6e2eeb91f94e65173142620a59e222adabbc91db65ba49b372e819c39ee57b06",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 2,
+          "spread": 0.0,
+          "sha256": "1a48597ac5a8ba1dee15d64d4450ac844bb93326a57f5aa0932044fe6596645c",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        },
+        {
+          "points": 0,
+          "spread": 0,
+          "sha256": "4248a08e8619fd1bde01fcbd6e5ecfff02e2e25bc7f7ff96af13e2b10e1dc67f",
+          "vs_pre": {
+            "points": 0,
+            "spread": 0
+          },
+          "passes_pre": false
+        }
+      ],
+      "matches_pre": 0,
+      "verified_visual": false
+    }
+  ],
+  "frozen": "2026-12-12T23:58:31.090317+07:00",
+  "end": "2026-12-12T23:58:32.454077+07:00"
+}

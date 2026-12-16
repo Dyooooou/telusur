@@ -1,0 +1,153 @@
+TY  - CPAPER
+AU  - Pizzi, Ed
+AU  - Roy, Sreya Dutta
+AU  - Ravindra, Sugosh Nagavara
+AU  - Goyal, Priya
+AU  - Douze, Matthijs
+TI  - A Self-Supervised Descriptor for Image Copy Detection
+T2  - Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition
+PY  - 2022
+SP  - 14532
+EP  - 14542
+UR  - https://openaccess.thecvf.com/content/CVPR2022/html/Pizzi_A_Self-Supervised_Descriptor_for_Image_Copy_Detection_CVPR_2022_paper.html
+N1  - Modul 04 L01; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Lu, Yichen
+AU  - Nie, Siwei
+AU  - Lu, Minlong
+AU  - Yang, Xudong
+AU  - Zhang, Xiaobo
+AU  - Zhang, Peng
+TI  - Tracing Copied Pixels and Regularizing Patch Affinity in Copy Detection
+T2  - Proceedings of the IEEE/CVF International Conference on Computer Vision
+PY  - 2025
+SP  - 19248
+EP  - 19257
+UR  - https://openaccess.thecvf.com/content/ICCV2025/html/Lu_Tracing_Copied_Pixels_and_Regularizing_Patch_Affinity_in_Copy_Detection_ICCV_2025_paper.html
+N1  - Modul 04 L02; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Baraldi, Lorenzo
+AU  - Bucciarelli, Davide
+AU  - Betti, Federico
+AU  - Cornia, Marcella
+AU  - Baraldi, Lorenzo
+AU  - Sebe, Nicu
+AU  - Cucchiara, Rita
+TI  - What Changed? Detecting and Evaluating Instruction-Guided Image Edits with Multimodal Large Language Models
+T2  - Proceedings of the IEEE/CVF International Conference on Computer Vision
+PY  - 2025
+SP  - 16217
+EP  - 16226
+UR  - https://openaccess.thecvf.com/content/ICCV2025/html/Baraldi_What_Changed_Detecting_and_Evaluating_Instruction-Guided_Image_Edits_with_Multimodal_ICCV_2025_paper.html
+N1  - Modul 04 L03; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Liu, Yuan
+AU  - Hou, Saihui
+AU  - Hou, Saijie
+AU  - Du, Jiabao
+AU  - Meng, Shibei
+AU  - Huang, Yongzhen
+TI  - OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning
+T2  - Proceedings of the IEEE/CVF International Conference on Computer Vision
+PY  - 2025
+SP  - 21440
+EP  - 21449
+UR  - https://openaccess.thecvf.com/content/ICCV2025/html/Liu_OmniDiff_A_Comprehensive_Benchmark_for_Fine-grained_Image_Difference_Captioning_ICCV_2025_paper.html
+N1  - Modul 04 L04; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Di, Zonglin
+AU  - Shi, Jing
+AU  - Fan, Yifei
+AU  - Tan, Hao
+AU  - Black, Alexander
+AU  - Collomosse, John
+AU  - Liu, Yang
+TI  - DiffTell: A High-Quality Dataset for Describing Image Manipulation Changes
+T2  - Proceedings of the IEEE/CVF International Conference on Computer Vision
+PY  - 2025
+SP  - 24580
+EP  - 24590
+UR  - https://openaccess.thecvf.com/content/ICCV2025/html/Di_DiffTell_A_High-Quality_Dataset_for_Describing_Image_Manipulation_Changes_ICCV_2025_paper.html
+N1  - Modul 04 L05; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Evennou, Gautier
+AU  - Chaffin, Antoine
+AU  - Chappelier, Vivien
+AU  - Kijak, Ewa
+TI  - Reframing Image Difference Captioning with BLIP2IDC and Synthetic Augmentation
+T2  - Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision
+PY  - 2025
+SP  - 1392
+EP  - 1402
+UR  - https://openaccess.thecvf.com/content/WACV2025/papers/Evennou_Reframing_Image_Difference_Captioning_with_BLIP2IDC_and_Synthetic_Augmentation_WACV_2025_paper.pdf
+N1  - Modul 04 L06; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Shao, Rui
+AU  - Wu, Tianxing
+AU  - Liu, Ziwei
+TI  - Detecting and Grounding Multi-Modal Media Manipulation
+T2  - Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition
+PY  - 2023
+SP  - 6904
+EP  - 6913
+UR  - https://openaccess.thecvf.com/content/CVPR2023/html/Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.html
+N1  - Modul 04 L07; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Li, Yiheng
+AU  - Yang, Yang
+AU  - Tan, Zichang
+AU  - Liu, Huan
+AU  - Chen, Weihua
+AU  - Zhou, Xu
+AU  - Lei, Zhen
+TI  - Unleashing the Potential of Consistency Learning for Detecting and Grounding Multi-Modal Media Manipulation
+T2  - Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition
+PY  - 2025
+SP  - 9242
+EP  - 9252
+UR  - https://openaccess.thecvf.com/content/CVPR2025/html/Li_Unleashing_the_Potential_of_Consistency_Learning_for_Detecting_and_Grounding_CVPR_2025_paper.html
+N1  - Modul 04 L08; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Qi, Peng
+AU  - Yan, Zehong
+AU  - Hsu, Wynne
+AU  - Lee, Mong Li
+TI  - SNIFFER: Multimodal Large Language Model for Explainable Out-of-Context Misinformation Detection
+T2  - Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition
+PY  - 2024
+SP  - 13052
+EP  - 13062
+UR  - https://openaccess.thecvf.com/content/CVPR2024/html/Qi_SNIFFER_Multimodal_Large_Language_Model_for_Explainable_Out-of-Context_Misinformation_Detection_CVPR_2024_paper.html
+N1  - Modul 04 L09; accessed 2026-11-18
+ER  - 
+
+TY  - CPAPER
+AU  - Luo, Grace
+AU  - Darrell, Trevor
+AU  - Rohrbach, Anna
+TI  - NewsCLIPpings: Automatic Generation of Out-of-Context Multimodal Media
+T2  - Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing
+PY  - 2021
+SP  - 6801
+EP  - 6817
+UR  - https://aclanthology.org/2021.emnlp-main.545/
+DO  - 10.18653/v1/2021.emnlp-main.545
+N1  - Modul 04 L10; accessed 2026-11-18
+ER  - 
+

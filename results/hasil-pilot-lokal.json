@@ -1,0 +1,108 @@
+{
+  "basis": "Identitas berkas, verifikasi asal masih diperlukan. Uji lokal tanpa model bahasa dan tanpa pencarian daring.",
+  "queries": 9,
+  "same_id": 9,
+  "pass_visual": 5,
+  "alternate_pass": 0,
+  "results": [
+    {
+      "query": "post_1.jpg",
+      "top": {
+        "file": "pre_1.jpg",
+        "points": 305,
+        "spread": 23.2
+      },
+      "pass_visual": true,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_2.jpg",
+      "top": {
+        "file": "pre_2.jpg",
+        "points": 81,
+        "spread": 56.7
+      },
+      "pass_visual": true,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_3.jpg",
+      "top": {
+        "file": "pre_3.jpg",
+        "points": 421,
+        "spread": 61.2
+      },
+      "pass_visual": true,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_4.jpg",
+      "top": {
+        "file": "pre_4.jpg",
+        "points": 36,
+        "spread": 1.2
+      },
+      "pass_visual": false,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_5.jpg",
+      "top": {
+        "file": "pre_5.jpg",
+        "points": 24,
+        "spread": 4.4
+      },
+      "pass_visual": false,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_6.jpg",
+      "top": {
+        "file": "pre_6.jpg",
+        "points": 78,
+        "spread": 3.4
+      },
+      "pass_visual": false,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_7.jpg",
+      "top": {
+        "file": "pre_7.jpg",
+        "points": 261,
+        "spread": 49.8
+      },
+      "pass_visual": true,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_8.jpg",
+      "top": {
+        "file": "pre_8.jpg",
+        "points": 448,
+        "spread": 77.2
+      },
+      "pass_visual": true,
+      "alternate_pass": false,
+      "same_id": true
+    },
+    {
+      "query": "post_9.jpg",
+      "top": {
+        "file": "pre_9.jpg",
+        "points": 7,
+        "spread": 2.4
+      },
+      "pass_visual": false,
+      "alternate_pass": false,
+      "same_id": true
+    }
+  ]
+}
