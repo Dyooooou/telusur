@@ -20,7 +20,7 @@ The final submission is separate from Modules 01–14. The course guide lists it
 | Code and dataset documentation | [Prototype](prototype/) · [Data access and manifest](data/) |
 | Evidence and bibliography | [Pilot results](results/) · [BibTeX and RIS](references/) |
 
-The internal log records technical revisions. Presentation panel feedback and independent peer review have not been documented. Reference exports are included, but no evidence of a Zotero or Mendeley import was supplied.
+The internal log records technical revisions. Module 12 includes the review form, revision log and one-page Research Canvas. No presentation panel feedback is on file. Reference exports are included, but no evidence of a Zotero or Mendeley import was supplied.
 
 ## Coursework
 
@@ -35,7 +35,7 @@ The internal log records technical revisions. Presentation panel feedback and in
 - [09 · Data quality, validity and leakage controls](modules/module-09/Modul-09-Kendali-Mutu-Data.pdf)
 - [10 · Analysis plan and preliminary results](modules/module-10/Modul-10-Rencana-Analisis.pdf)
 - [11 · Ethics and reproducibility](modules/module-11/Modul-11-Etika-dan-Keterulangan.pdf)
-- [12 · Research Canvas and internal evaluation](modules/module-12/Modul-12-Research-Canvas.pdf)
+- 12 · Research Canvas and peer review form ([PDF](modules/module-12/Modul-12-Research-Canvas.pdf), [Word](modules/module-12/Modul-12-Research-Canvas.docx))
 - [13 · Draft mini proposal](modules/module-13/Modul-13-Draf-Mini-Proposal.pdf)
 - [14 · Proposal presentation and defense preparation](modules/module-14/Modul-14-Presentasi-dan-Pertahanan.pdf)
 
