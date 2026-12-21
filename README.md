@@ -8,7 +8,7 @@ Telusur investigates whether a system can retrieve a reference for an edited ima
 
 ## Final mini proposal
 
-[Download the seven-page UAS submission](mini-proposal/UAS-Submission.pdf)
+Download the seven-page UAS submission ([PDF](mini-proposal/UAS-Submission.pdf), [Word](mini-proposal/UAS-Submission.docx)).
 
 The final submission is separate from Modules 01–14. The course guide lists it under the final assessment. The coursework PDFs and prototype interface retain their original Indonesian wording.
 
@@ -24,20 +24,20 @@ The internal log records technical revisions. Module 12 includes the review form
 
 ## Coursework
 
-- [01 · Research Canvas and research workflow](modules/module-01/Modul-01-Research-Canvas-dan-Alur-Riset.pdf)
-- [02 · Problem statement and empirical evidence](modules/module-02/Modul-02-Masalah-dan-Bukti-Empiris.pdf)
-- [03 · Research questions and objectives](modules/module-03/Modul-03-Pertanyaan-dan-Tujuan.pdf)
-- [04 · Literature review and ten-paper matrix](modules/module-04/Modul-04-Matriks-Literatur.pdf)
-- [05 · Research gap and novelty](modules/module-05/Modul-05-Research-Gap-dan-Kebaruan.pdf)
-- [06 · Operational definitions and variables](modules/module-06/Modul-06-Operasionalisasi-Variabel.pdf)
-- [07 · Experimental design and hypotheses](modules/module-07/Modul-07-Desain-dan-Hipotesis.pdf)
-- [08 · Sampling and dataset partitioning](modules/module-08/Modul-08-Sampling-dan-Partisi.pdf)
-- [09 · Data quality, validity and leakage controls](modules/module-09/Modul-09-Kendali-Mutu-Data.pdf)
-- [10 · Analysis plan and preliminary results](modules/module-10/Modul-10-Rencana-Analisis.pdf)
-- [11 · Ethics and reproducibility](modules/module-11/Modul-11-Etika-dan-Keterulangan.pdf)
+- 01 · Research Canvas and research workflow ([PDF](modules/module-01/Modul-01-Research-Canvas-dan-Alur-Riset.pdf), [Word](modules/module-01/Modul-01-Research-Canvas-dan-Alur-Riset.docx))
+- 02 · Problem statement and empirical evidence ([PDF](modules/module-02/Modul-02-Masalah-dan-Bukti-Empiris.pdf), [Word](modules/module-02/Modul-02-Masalah-dan-Bukti-Empiris.docx))
+- 03 · Research questions and objectives ([PDF](modules/module-03/Modul-03-Pertanyaan-dan-Tujuan.pdf), [Word](modules/module-03/Modul-03-Pertanyaan-dan-Tujuan.docx))
+- 04 · Literature review and ten-paper matrix ([PDF](modules/module-04/Modul-04-Matriks-Literatur.pdf), [Word](modules/module-04/Modul-04-Matriks-Literatur.docx))
+- 05 · Research gap and novelty ([PDF](modules/module-05/Modul-05-Research-Gap-dan-Kebaruan.pdf), [Word](modules/module-05/Modul-05-Research-Gap-dan-Kebaruan.docx))
+- 06 · Operational definitions and variables ([PDF](modules/module-06/Modul-06-Operasionalisasi-Variabel.pdf), [Word](modules/module-06/Modul-06-Operasionalisasi-Variabel.docx))
+- 07 · Experimental design and hypotheses ([PDF](modules/module-07/Modul-07-Desain-dan-Hipotesis.pdf), [Word](modules/module-07/Modul-07-Desain-dan-Hipotesis.docx))
+- 08 · Sampling and dataset partitioning ([PDF](modules/module-08/Modul-08-Sampling-dan-Partisi.pdf), [Word](modules/module-08/Modul-08-Sampling-dan-Partisi.docx))
+- 09 · Data quality, validity and leakage controls ([PDF](modules/module-09/Modul-09-Kendali-Mutu-Data.pdf), [Word](modules/module-09/Modul-09-Kendali-Mutu-Data.docx))
+- 10 · Analysis plan and preliminary results ([PDF](modules/module-10/Modul-10-Rencana-Analisis.pdf), [Word](modules/module-10/Modul-10-Rencana-Analisis.docx))
+- 11 · Ethics and reproducibility ([PDF](modules/module-11/Modul-11-Etika-dan-Keterulangan.pdf), [Word](modules/module-11/Modul-11-Etika-dan-Keterulangan.docx))
 - 12 · Research Canvas and peer review form ([PDF](modules/module-12/Modul-12-Research-Canvas.pdf), [Word](modules/module-12/Modul-12-Research-Canvas.docx))
-- [13 · Draft mini proposal](modules/module-13/Modul-13-Draf-Mini-Proposal.pdf)
-- [14 · Proposal presentation and defense preparation](modules/module-14/Modul-14-Presentasi-dan-Pertahanan.pdf)
+- 13 · Draft mini proposal ([PDF](modules/module-13/Modul-13-Draf-Mini-Proposal.pdf), [Word](modules/module-13/Modul-13-Draf-Mini-Proposal.docx))
+- 14 · Proposal presentation and defense preparation ([PDF](modules/module-14/Modul-14-Presentasi-dan-Pertahanan.pdf), [Word](modules/module-14/Modul-14-Presentasi-dan-Pertahanan.docx))
 
 ## Pilot findings
 
