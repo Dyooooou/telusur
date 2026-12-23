@@ -20,7 +20,7 @@ The final submission is separate from Modules 01–14. The course guide lists it
 | Code and dataset documentation | [Prototype](prototype/) · [Data access and manifest](data/) |
 | Evidence and bibliography | [Pilot results](results/) · [BibTeX and RIS](references/) |
 
-The internal log records technical revisions. Module 12 includes the review form, revision log and one-page Research Canvas. No presentation panel feedback is on file. Reference exports are included, but no evidence of a Zotero or Mendeley import was supplied.
+The internal log records technical revisions. Module 12 includes the review form, revision log and one-page Research Canvas. No presentation panel feedback is on file. The [Zotero import check](references/Verifikasi-Zotero.csv) covers all ten papers. The [technical audit](results/Audit-teknis.csv) records the nine development queries.
 
 ## Coursework
 
@@ -38,6 +38,8 @@ The internal log records technical revisions. Module 12 includes the review form
 - 12 · Research Canvas and peer review form ([PDF](modules/module-12/Modul-12-Research-Canvas.pdf), [Word](modules/module-12/Modul-12-Research-Canvas.docx))
 - 13 · Draft mini proposal ([PDF](modules/module-13/Modul-13-Draf-Mini-Proposal.pdf), [Word](modules/module-13/Modul-13-Draf-Mini-Proposal.docx))
 - 14 · Proposal presentation and defense preparation ([PDF](modules/module-14/Modul-14-Presentasi-dan-Pertahanan.pdf), [Word](modules/module-14/Modul-14-Presentasi-dan-Pertahanan.docx))
+
+The [10 slides](modules/module-14/Slide-untuk-Rekaman.pdf) follow the seven sections of the course guide. The [two-speaker script](modules/module-14/Naskah-dan-Panduan-Rekam.pdf) ([Word](modules/module-14/Naskah-dan-Panduan-Rekam.docx)) includes a 20-minute recording plan and a 10-minute classroom outline.
 
 ## Pilot findings
 
